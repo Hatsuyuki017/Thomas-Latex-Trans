@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.idx
+*.ilg
+*.ind
+*.log
+*.out
+*.run.xml
+*.toc
+*.xdv
+*.synctex.gz
+missfont.log
+
+# Generated book outputs
+*.pdf
+SMI-Thomas-Latex-Book*/
+SMI-Exercise-Solutions-Book*/
+Thomas-Latex-Trans-workspace/
+
+# Local source material
+*.ppt
+*.pptx
+*.pdf
+*.doc
+*.docx
+
+# Local scratch
+.thomas_latex_trans_tmp/
+.fontcache/
